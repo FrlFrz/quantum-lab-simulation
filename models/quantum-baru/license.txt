@@ -1,0 +1,11 @@
+Model Information:
+* title:	Quantum Computer (textured)
+* source:	https://sketchfab.com/3d-models/quantum-computer-textured-6210138f34c54b239c00717cdb6b083d
+* author:	Scimitar2.0 (https://sketchfab.com/Scimitar2.0)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Quantum Computer (textured)" (https://sketchfab.com/3d-models/quantum-computer-textured-6210138f34c54b239c00717cdb6b083d) by Scimitar2.0 (https://sketchfab.com/Scimitar2.0) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

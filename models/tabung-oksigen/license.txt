@@ -1,0 +1,11 @@
+Model Information:
+* title:	Simple Oxygen Tank
+* source:	https://sketchfab.com/3d-models/simple-oxygen-tank-b549fd81fdae40948cfb4c36df8c230e
+* author:	Blender3D (https://sketchfab.com/Blender3D)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Simple Oxygen Tank" (https://sketchfab.com/3d-models/simple-oxygen-tank-b549fd81fdae40948cfb4c36df8c230e) by Blender3D (https://sketchfab.com/Blender3D) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
